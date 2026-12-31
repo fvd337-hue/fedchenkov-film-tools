@@ -34,4 +34,4 @@ Optical prism/refraction utilities, shot-change and rhythm analysis, richer scop
 
 ## Contributions
 
-Start with a clear reproduction, a synthetic or rights-cleared sample, expected behavior and OS/version details. Do not upload client footage, credentials, private brand assets, or paid effect packs. The repository is under preparation; a public release and license will be chosen after review.
+Start with a clear reproduction, a synthetic or rights-cleared sample, expected behavior and OS/version details. Do not upload client footage, credentials, private brand assets, or paid effect packs. This project is released under the [MIT License](LICENSE). Third-party dependencies retain their own licenses. This is an early prototype; feedback and reproducible bug reports are welcome.
